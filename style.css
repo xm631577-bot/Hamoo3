@@ -1,0 +1,86 @@
+
+body {
+  margin: 0;
+  padding: 0;
+  background: url('background.jpg') no-repeat center center fixed;
+  background-size: cover;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.container {
+  margin-top: 100px;
+}
+
+.title {
+  font-size: 64px;
+  font-weight: bold;
+  text-shadow: 0 0 10px white;
+}
+
+.social-icons {
+  margin-top: 40px;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.social-icons img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 3px solid white;
+  padding: 5px;
+  background-color: rgba(0, 0, 0, 0.5);
+  transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+  transform: scale(1.1);
+}
+
+.views {
+  margin-top: 40px;
+  font-size: 20px;
+  color: white;
+  text-shadow: 0 0 5px black;
+}
+
+.music-toggle {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+
+.music-button {
+  background-color: #222;
+  padding: 10px 15px;
+  border-radius: 30px;
+  border: 2px solid white;
+  cursor: pointer;
+  font-size: 20px;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.music-button:hover {
+  background-color: white;
+  color: black;
+}
+
+/* تأثير التلج */
+.snow {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: url("https://media.giphy.com/media/J2XPgfzQZk1uo/giphy.gif");
+  background-size: cover;
+  opacity: 0.3;
+  z-index: 1;
+}

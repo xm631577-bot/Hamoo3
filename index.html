@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HaMoo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="snow"></div>
+  <audio id="bg-music" loop>
+    <source src="music.mp3" type="audio/mpeg" />
+  </audio>
+  <div class="music-toggle">
+    <input type="checkbox" id="musicCheck">
+    <label for="musicCheck" class="music-button">
+      <span class="icon">🎧</span>
+    </label>
+  </div>
+
+  <div class="container">
+    <h1 class="title">HaMoo</h1>
+    <div class="social-icons">
+      <a href="https://www.tiktok.com/@hamoo.official_1" target="_blank"><img src="tiktok.png" alt="TikTok"></a>
+      <a href="https://www.youtube.com/@hamoogaming" target="_blank"><img src="youtube.png" alt="YouTube"></a>
+      <a href="https://www.instagram.com/" target="_blank"><img src="instagram.png" alt="Instagram"></a>
+      <a href="https://discord.gg/X9pheSeHzQ" target="_blank"><img src="discord.png" alt="Discord"></a>
+    </div>
+    <div class="views">👁 1</div>
+  </div>
+
+  <script>
+    const music = document.getElementById("bg-music");
+    const toggle = document.getElementById("musicCheck");
+    toggle.addEventListener("change", function () {
+      if (this.checked) {
+        music.play();
+      } else {
+        music.pause();
+      }
+    });
+  </script>
+</body>
+</html>
